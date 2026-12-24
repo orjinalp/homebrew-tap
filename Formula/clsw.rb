@@ -2,23 +2,23 @@
 class Clsw < Formula
   desc "Claude Code profilleri arasında hesap değiştirme, limit ve maliyet görüntüleme"
   homepage "https://github.com/orjinalp/clsw"
-  version "1.3.7"
+  version "1.3.8"
 
   on_macos do
     on_arm do
-      url "https://github.com/orjinalp/clsw/releases/download/v1.3.7/clsw-macos-arm64.tar.gz"
-      sha256 "8065d3f90256227a5eb59846b5dbfb23c73dbb2d7141ccffbf2285e35e930396"
+      url "https://github.com/orjinalp/clsw/releases/download/v1.3.8/clsw-macos-arm64.tar.gz"
+      sha256 "9a77062f13dd3c983ad235a9ba7eca1aca8ce6d440e3ac8b6bda340ae29021a2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/orjinalp/clsw/releases/download/v1.3.7/clsw-linux-x64.tar.gz"
-      sha256 "6edb0413ecd826380f7552c0aba579f8b31eacd66a8e581ae6182961cd83f84c"
+      url "https://github.com/orjinalp/clsw/releases/download/v1.3.8/clsw-linux-x64.tar.gz"
+      sha256 "bc82cc13dbfc1b39ca921c76f6bee584eb6a914511ddcd1e1f6d28cb09758b7f"
     end
     on_arm do
-      url "https://github.com/orjinalp/clsw/releases/download/v1.3.7/clsw-linux-arm64.tar.gz"
-      sha256 "5ea10b58a885827c50e6a1c55505296aa72a7aa999120139ccbe1905eae6e39c"
+      url "https://github.com/orjinalp/clsw/releases/download/v1.3.8/clsw-linux-arm64.tar.gz"
+      sha256 "cf79efec2daa806a169f75ebaa73de26083d4f48648f4becf124b36b7b1fd534"
     end
   end
 
